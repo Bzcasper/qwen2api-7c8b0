@@ -3,3 +3,5 @@ node_modules/
 .claude/
 ..wrangler/
 test-reasoning-compat.js
+.env*
+.env.*
